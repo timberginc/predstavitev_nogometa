@@ -1,0 +1,35 @@
+Fotografije in vizualno gradivo za projektno nalogo (Berginc_Tim)
+
+1. Fotografije igralcev v index.html (Wikimedia Commons)
+
+- Lionel Messi
+  Avtor: Andy Witchger
+  Vir: https://commons.wikimedia.org/wiki/File:Lionel_Messi_2025.jpg
+  Licenca: Creative Commons Attribution 2.0 (CC BY 2.0)
+  https://creativecommons.org/licenses/by/2.0/
+
+- Cristiano Ronaldo
+  Avtor: Анна Нэсси
+  Vir: https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_2018.jpg
+  Licenca: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+- Luka Modrić
+  Avtor: Bryan Berlin / WikiPortraits
+  Vir: https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055_(cropped).jpg
+  Licenca: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+- Jan Oblak
+  Avtor: Анна Нэсси
+  Vir: https://commons.wikimedia.org/wiki/File:Jan_Oblak_2019.jpg
+  Licenca: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+Opomba: Fotografije igralcev se nalagajo s strežnikov Wikimedia Commons (potrebna je internetna povezava).
+
+2. Lokalne fotografije v mapi images/
+- stadion_ozadje.jpg (nočni pogled na stadion v ozadju naslovnega dela)
+- nogometna_zoga.jpg (profesionalna žoga na mokri travi pod žarometi)
+- nogometna_oprema.jpg (kopačke, žoga, ščitniki in vratarjeve rokavice na travi)
+Vse tri lokalne fotografije so bile ustvarjene s pomočjo AI posebej za to šolsko projektno nalogo.
