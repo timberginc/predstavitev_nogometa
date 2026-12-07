@@ -14,7 +14,7 @@ Ta repozitorij vsebuje mojo spletno stran o nogometu (**Matchday Edition**), izd
 
 ## 💡 Kaj sem se naučil
 - Strukturiranje spletne strani s semantičnimi oznakami **HTML5**.
-- Oblikovanje postavitve s **CSS Grid** in **Flexbox** ter izdelavo odzivnega dizajna (burger meni in prilagoditev za telefon).
+- Oblikovanje postavitve s **CSS** ter izdelavo odzivnega dizajna (burger meni in prilagoditev za telefon).
 - Izdelavo interaktivnih elementov in pojavnih oken brez zunanjih knjižnic.
 - Uporabo **GitHuba** za shranjevanje verzij kode in pisanje preglednih commitov.
 
