@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <!-- Osnovne nastavitve dokumenta, kodiranje UTF-8 in prilagoditev za mobilne naprave -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>NOGOMET. Pravila, taktika, oprema in znani igralci</title>
+
+    <!-- Mobilna aplikacija & PWA podpora (iOS / Android) -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="NOGOMET.">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#030b07">
+
+    <!-- SEO in deljenje na družbenih omrežjih (Open Graph + Twitter Card) -->
+    <meta name="description" content="Spletna stran o nogometu: pravila IFAB, postavitev 4-3-3, oprema, znani igralci in kratek kviz.">
+    <meta name="keywords" content="nogomet, pravila nogometa, nogometna oprema, taktika 4-3-3, Lionel Messi, Cristiano Ronaldo, Luka Modrić, Jan Oblak, VAR, offsajd">
+    <meta name="author" content="Tim Berginc, 3. Ra">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sl_SI">
+    <meta property="og:title" content="NOGOMET. Pravila, taktika, oprema in znani igralci">
+    <meta property="og:description" content="Pravila nogometa, postavitev 4-3-3, oprema in predstavitev štirih znanih igralcev.">
+    <meta property="og:image" content="images/nogometna_zoga.jpg">
+    <meta property="og:image:alt" content="Profesionalna nogometna žoga na mokri travi pod nočnimi žarometi stadiona">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Ikona zavihka in domačega zaslona (SVG favicon) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2305120b'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23c4f84a' stroke-width='4'/%3E%3Cpolygon points='32,20 42,27 38,39 26,39 22,27' fill='%23c4f84a'/%3E%3C/svg%3E">
+
+    <!-- Pisavi iz Google Fonts (če se ne naložita, se uporabi sistemska pisava) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Povezava do ločene CSS datoteke -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+
+    <!-- Povezava za hiter preskok na glavno vsebino (dostopnost) -->
+    <a class="preskok-vsebina" href="#glavna-vsebina">Preskoči na vsebino</a>
+
+    <!-- Čisti CSS indikator napredka branja na vrhu zaslona -->
+    <div class="napredek-branja" aria-hidden="true"></div>
+
+    <!-- LEBDEČA STEKLENA GLAVA Z LOGOTIPOM, NAMIZNO NAVIGACIJO IN BURGER MENIJEM -->
+    <header id="glava" class="glava">
+        <div class="ovoj glava-vsebina">
+            <a class="logo" href="#vrh" aria-label="Nogomet – na vrh strani">
+                <span class="logo-pika" aria-hidden="true"></span>
+                NOGOMET<span>.</span>
+            </a>
+
+            <!-- Namizna navigacija -->
+            <nav class="navigacija" aria-label="Glavna navigacija">
+                <a href="#uvod" data-cilj="uvod">Taktika</a>
+                <a href="#pravila" data-cilj="pravila">Pravila</a>
+                <a href="#oprema" data-cilj="oprema">Oprema</a>
+                <a href="#igralci" data-cilj="igralci">Zvezdniki</a>
+                <a href="#kviz" data-cilj="kviz">Kviz</a>
+                <a href="#viri" data-cilj="viri">Viri</a>
+            </nav>
+
+            <a class="glava-cta" href="#igralci">Zvezdniki ↗</a>
+
+            <!-- Mobilni / tablični burger gumb -->
+            <button
+                type="button"
+                id="burger-gumb"
+                class="burger-gumb"
+                aria-expanded="false"
+                aria-controls="mobilni-meni"
+                aria-label="Odpri navigacijski meni">
+                <span class="burger-besedilo">MENI</span>
+                <span class="burger-ikona" aria-hidden="true">
+                    <span class="burger-crta"></span>
+                    <span class="burger-crta"></span>
+                    <span class="burger-crta"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ZATEMNJENO OZADJE IN MOBILNI BURGER PREDAL -->
+    <div id="meni-ozadje" class="meni-ozadje" aria-hidden="true"></div>
+
+    <nav id="mobilni-meni" class="mobilni-meni" aria-label="Mobilna navigacija" aria-hidden="true">
+        <div class="mobilni-meni-notranjost">
+            <div class="mobilni-meni-glava">
+                <span class="mobilni-meni-nadnaslov">NAVIGACIJA · HITRI SKOK</span>
+                <span class="mobilni-meni-znacka">MATCHDAY</span>
+            </div>
+
+            <ul class="mobilni-meni-seznam">
+                <li style="--i: 0;">
+                    <a href="#uvod" data-cilj="uvod">
+                        <span class="meni-st">01</span>
+                        <span class="meni-naziv">
+                            <strong>Taktika &amp; 4–3–3</strong>
+                            <small>Interaktivna postavitev na igrišču</small>
+                        </span>
+                        <span class="meni-puscica" aria-hidden="true">→</span>
+                    </a>
+                </li>
+                <li style="--i: 1;">
+                    <a href="#pravila" data-cilj="pravila">
+                        <span class="meni-st">02</span>
+                        <span class="meni-naziv">
+                            <strong>Pravila igre</strong>
+                            <small>Pravila IFAB, kartoni, VAR in offsajd</small>
+                        </span>
+                        <span class="meni-puscica" aria-hidden="true">→</span>
+                    </a>
+                </li>
+                <li style="--i: 2;">
+                    <a href="#oprema" data-cilj="oprema">
+                        <span class="meni-st">03</span>
+                        <span class="meni-naziv">
+                            <strong>Nogometna oprema</strong>
+                            <small>Dres, ščitniki, kopačke in rokavice</small>
+                        </span>
+                        <span class="meni-puscica" aria-hidden="true">→</span>
+                    </a>
+                </li>
+                <li style="--i: 3;">
+                    <a href="#igralci" data-cilj="igralci">
+                        <span class="meni-st">04</span>
+                        <span class="meni-naziv">
+                            <strong>Znani nogometaši</strong>
+                            <small>Messi, Ronaldo, Modrić in Oblak</small>
+                        </span>
+                        <span class="meni-puscica" aria-hidden="true">→</span>
+                    </a>
+                </li>
+                <li style="--i: 4;">
+                    <a href="#kviz" data-cilj="kviz">
+                        <span class="meni-st">05</span>
+                        <span class="meni-naziv">
+                            <strong>Nogometni kviz</strong>
+                            <small>3 hitra vprašanja za preverjanje znanja</small>
+                        </span>
+                        <span class="meni-puscica" aria-hidden="true">→</span>
+                    </a>
+                </li>
+                <li style="--i: 5;">
+                    <a href="#viri" data-cilj="viri">
+                        <span class="meni-st">06</span>
+                        <span class="meni-naziv">
+                            <strong>Viri in projekt</strong>
+                            <small>IFAB, FIFA, UEFA, NZS in kolofon</small>
+                        </span>
+                        <span class="meni-puscica" aria-hidden="true">→</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="mobilni-meni-spodaj">
+                <a class="mobilni-meni-cta" href="#igralci">Poglej zvezdnike ↗</a>
+                <a class="mobilni-meni-vrh" href="#vrh">↑ Na vrh</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="glavna-vsebina">
+
+        <!-- =======================================================
+             1. CELOZASLONSKI STADIONSKI UVOD (HERO)
+             ======================================================= -->
+        <section id="hero">
+            <div class="hero-svetloba" aria-hidden="true"></div>
+            <div class="ovoj hero-vsebina">
+                <div class="hero-mreza">
+                    <div class="hero-besedilo">
+                        <p class="nadnaslov hero-znacka">MATCHDAY · 90 MINUT IGRE</p>
+                        <h1>
+                            NOGOMET JE
+                            <span class="poudarek-limeta">IGRA ZA VSE.</span>
+                        </h1>
+                        <p class="hero-opis">
+                            Na strani so zbrana osnovna <strong>pravila nogometa</strong>, razlaga postavitve
+                            <em>4–3–3</em>, opis opreme in štirje znani igralci. Na koncu lahko
+                            s kratkim kvizom preveriš svoje znanje.
+                        </p>
+
+                        <div class="hero-gumbi">
+                            <a class="gumb" href="#uvod">Poglej taktiko</a>
+                            <a class="gumb-steklo" href="#pravila">Pravila igre</a>
+                            <a class="gumb-povezava" href="#kviz">Reši kviz →</a>
+                        </div>
+
+                        <div class="hero-metrika" role="group" aria-label="Hitri poudarki">
+                            <div class="metrika-element">
+                                <strong>4+ mrd</strong>
+                                <span>navijačev po svetu</span>
+                            </div>
+                            <div class="metrika-element">
+                                <strong>211</strong>
+                                <span>članic zveze FIFA</span>
+                            </div>
+                            <div class="metrika-element">
+                                <strong>105 × 68 m</strong>
+                                <span>standardno igrišče</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nagibna 3D kartica s fotografijo žoge -->
+                    <div class="hero-vizual">
+                        <div class="hero-slika">
+                            <div class="hero-slika-vrh">
+                                <span class="znac-live">MATCH DAY / 01</span>
+                                <span class="znac-kakovost">FIFA QUALITY PRO</span>
+                            </div>
+                            <div class="hero-slika-ovoj">
+                                <img src="images/nogometna_zoga.jpg" width="1264" height="848" fetchpriority="high" decoding="async" alt="Profesionalna nogometna žoga na mokri travi pod nočnimi žarometi stadiona">
+                            </div>
+                            <div class="hero-slika-napis">
+                                <div>
+                                    <strong>Središče igrišča · Začetni udarec</strong>
+                                    <span>Tekma se začne z udarcem žoge iz središča.</span>
+                                </div>
+                                <span class="ura-tekme">90:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEPREKINJEN ŠPORTNI TRAK (NESKONČNI CSS MARQUEE) -->
+        <div class="trak-novic" aria-hidden="true">
+            <div class="trak-vsebina">
+                <div class="trak-sklop">
+                <span>★ KRALJ ŠPORTOV</span>
+                <span>•</span>
+                <span>11 PROTI 11 NA ZELENICI</span>
+                <span>•</span>
+                <span>URADNA PRAVILA IFAB</span>
+                <span>•</span>
+                <span>VAR &amp; OFFSAJD</span>
+                <span>•</span>
+                <span>MESSI · RONALDO · MODRIĆ · OBLAK</span>
+                <span>•</span>
+                <span>FAIR PLAY &amp; EKIPNI DUH</span>
+                <span>•</span>
+                <span>★ KRALJ ŠPORTOV</span>
+                <span>•</span>
+                <span>11 PROTI 11 NA ZELENICI</span>
+                <span>•</span>
+                <span>URADNA PRAVILA IFAB</span>
+                <span>•</span>
+                <span>VAR &amp; OFFSAJD</span>
+                <span>•</span>
+                <span>MESSI · RONALDO · MODRIĆ · OBLAK</span>
+                <span>•</span>
+                <span>FAIR PLAY &amp; EKIPNI DUH</span>
+                <span>•</span>
+                </div>
+                <div class="trak-sklop" aria-hidden="true">
+                <span>★ KRALJ ŠPORTOV</span>
+                <span>•</span>
+                <span>11 PROTI 11 NA ZELENICI</span>
+                <span>•</span>
+                <span>URADNA PRAVILA IFAB</span>
+                <span>•</span>
+                <span>VAR &amp; OFFSAJD</span>
+                <span>•</span>
+                <span>MESSI · RONALDO · MODRIĆ · OBLAK</span>
+                <span>•</span>
+                <span>FAIR PLAY &amp; EKIPNI DUH</span>
+                <span>•</span>
+                <span>★ KRALJ ŠPORTOV</span>
+                <span>•</span>
+                <span>11 PROTI 11 NA ZELENICI</span>
+                <span>•</span>
+                <span>URADNA PRAVILA IFAB</span>
+                <span>•</span>
+                <span>VAR &amp; OFFSAJD</span>
+                <span>•</span>
+                <span>MESSI · RONALDO · MODRIĆ · OBLAK</span>
+                <span>•</span>
+                <span>FAIR PLAY &amp; EKIPNI DUH</span>
+                <span>•</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PREKRIVAJOČA SE NEONSKA BENTO PASICA S KLJUČNIMI ŠTEVILKAMI -->
+        <section class="pasica" aria-label="Ključni podatki o nogometu">
+            <div class="ovoj pasica-mreza">
+                <div class="podatek">
+                    <span class="podatek-oznaka">EKIPNA IGRA</span>
+                    <strong>2 ekipi</strong>
+                    <span>tekmujeta na igrišču</span>
+                </div>
+                <div class="podatek">
+                    <span class="podatek-oznaka">POSTAVA</span>
+                    <strong>11 igralcev</strong>
+                    <span>v vsaki enajsterici</span>
+                </div>
+                <div class="podatek">
+                    <span class="podatek-oznaka">TRAJANJE</span>
+                    <strong>90 minut</strong>
+                    <span>dva polčasa po 45 min</span>
+                </div>
+                <div class="podatek">
+                    <span class="podatek-oznaka">MENJAVE</span>
+                    <strong>5 menjav</strong>
+                    <span>dovoljenih na tekmi</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+             2. O ŠPORTU + INTERAKTIVNO TAKTIČNO IGRIŠČE (PURE CSS!)
+             ======================================================= -->
+        <section id="uvod" class="odsek">
+            <div class="ovoj uvod-mreza">
+                <div class="uvod-besedilo">
+                    <p class="nadnaslov">Šport za vse generacije</p>
+                    <h2>Zakaj nogomet navdušuje ves svet?</h2>
+                    <p>
+                        Nogomet je najbolj priljubljen ekipni šport na svetu. Igrata ga dve ekipi, zmaga pa
+                        tista, ki da več golov. Igralci igrajo z nogami, glavo in trupom, z rokami pa sme
+                        žogo igrati <em>samo vratar</em> in to le v svojem kazenskem prostoru.
+                    </p>
+                    <p>
+                        Pomembni so <strong>tehnika, hitrost, kondicija in dobro sodelovanje</strong> v ekipi.
+                        Osnovna pravila so preprosta, zato tekmo razume skoraj vsak, ki jo gleda.
+                    </p>
+
+                    <div class="uvod-poudarki">
+                        <div class="poudarek-mini">
+                            <strong>Preprost začetek</strong>
+                            <span>Za igro potrebuješ samo žogo in nekaj prostora.</span>
+                        </div>
+                        <div class="poudarek-mini">
+                            <strong>Taktika</strong>
+                            <span>Postavitev, na primer 4–3–3 ali 4–4–2, lahko močno vpliva na tekmo.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INTERAKTIVNA TAKTIČNA TABLA 4-3-3 (100 % ČISTI HTML + CSS) -->
+                <div class="taktika-okvir">
+                    <div class="polozaji-glava">
+                        <div>
+                            <span class="polozaji-oznaka">INTERAKTIVNA POSTAVITEV · TAPNI LINIJO</span>
+                            <h3>Taktični položaji (4–3–3)</h3>
+                        </div>
+                        <span class="formacija-znacka">4-3-3</span>
+                    </div>
+
+                    <!-- Skriti radio gumbi za preklop aktivne linije brez JavaScripta -->
+                    <div class="taktika-sistem">
+                        <input type="radio" name="taktika" id="tab-gk" class="taktika-radio" checked>
+                        <input type="radio" name="taktika" id="tab-obr" class="taktika-radio">
+                        <input type="radio" name="taktika" id="tab-vez" class="taktika-radio">
+                        <input type="radio" name="taktika" id="tab-nap" class="taktika-radio">
+
+                        <div class="taktika-zavihki" role="group" aria-label="Izberi položaj na igrišču">
+                            <label for="tab-gk" class="taktika-gumb gumb-gk">GK · Vratar</label>
+                            <label for="tab-obr" class="taktika-gumb gumb-obr">OBR · Obramba</label>
+                            <label for="tab-vez" class="taktika-gumb gumb-vez">VEZ · Veza</label>
+                            <label for="tab-nap" class="taktika-gumb gumb-nap">NAP · Napad</label>
+                        </div>
+
+                        <!-- Grafično CSS nogometno igrišče z osvetlitvijo izbrane linije -->
+                        <div class="igrisce-vizual" role="group" aria-label="Shema postavitve 4-3-3 na igrišču">
+                            <div class="igrisce-sredina" aria-hidden="true"></div>
+                            <div class="igrisce-kazenski-zgoraj" aria-hidden="true"></div>
+                            <div class="igrisce-kazenski-spodaj" aria-hidden="true"></div>
+
+                            <div class="linija linija-nap">
+                                <span class="tocka">LW</span>
+                                <span class="tocka">ST</span>
+                                <span class="tocka">RW</span>
+                            </div>
+                            <div class="linija linija-vez">
+                                <span class="tocka">CM</span>
+                                <span class="tocka">CDM</span>
+                                <span class="tocka">CM</span>
+                            </div>
+                            <div class="linija linija-obr">
+                                <span class="tocka">LB</span>
+                                <span class="tocka">CB</span>
+                                <span class="tocka">CB</span>
+                                <span class="tocka">RB</span>
+                            </div>
+                            <div class="linija linija-gk">
+                                <span class="tocka">GK</span>
+                            </div>
+                        </div>
+
+                        <!-- Opisi vlog glede na izbrani zavihek -->
+                        <div class="taktika-opisi">
+                            <div class="taktika-opis opis-gk">
+                                <span class="oznaka-polozaja">GK</span>
+                                <div>
+                                    <strong>Vratar: zadnja linija obrambe</strong>
+                                    <p>Brani gol in sme v kazenskem prostoru igrati z rokami. Ker vidi celo igrišče, z glasom usmerja tudi obrambo.</p>
+                                </div>
+                            </div>
+                            <div class="taktika-opis opis-obr">
+                                <span class="oznaka-polozaja">OBR</span>
+                                <div>
+                                    <strong>Branilci: obramba pred golom</strong>
+                                    <p>Osrednja branilca ustavljata napade nasprotnika in igrata z glavo v zraku, bočna branilca pa se pogosto vključujeta tudi v napad.</p>
+                                </div>
+                            </div>
+                            <div class="taktika-opis opis-vez">
+                                <span class="oznaka-polozaja">VEZ</span>
+                                <div>
+                                    <strong>Vezisti: povezava med obrambo in napadom</strong>
+                                    <p>Na sredini igrišča odvzemajo žoge, podajajo napadalcem in določajo tempo igre.</p>
+                                </div>
+                            </div>
+                            <div class="taktika-opis opis-nap">
+                                <span class="oznaka-polozaja">NAP</span>
+                                <div>
+                                    <strong>Napadalci: dajejo gole</strong>
+                                    <p>Iščejo prostor za hrbtom obrambe, preigravajo nasprotnike in akcije zaključijo s strelom na gol.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="locnica">
+
+        <!-- =======================================================
+             3. TEMNA STADIONSKA ARENA: PRAVILA IN RAZŠIRLJIVI POJMI
+             ======================================================= -->
+        <section id="pravila" class="odsek odsek-temen">
+            <div class="ovoj">
+                <div class="glava-odseka glava-razpored">
+                    <div>
+                        <p class="nadnaslov">Kako poteka uradna tekma?</p>
+                        <h2>Osnovna pravila nogometa</h2>
+                        <p class="uvodni-opis">
+                            Pravila poskrbijo, da je tekma poštena in varna.
+                            Na njihovo upoštevanje pazi glavni sodnik s pomočniki, na večjih tekmah pa mu pomaga tudi VAR.
+                        </p>
+                    </div>
+                    <div class="ifab-znacka">
+                        <span>STANDARD</span>
+                        <strong>IFAB 2026/27</strong>
+                    </div>
+                </div>
+
+                <!-- 4 temne kartice s pravili -->
+                <div class="kartice-pravila">
+                    <article class="kartica-temna">
+                        <div class="kartica-vrh">
+                            <span class="stevilka">01</span>
+                            <span class="mini-podatek">11 vs 11</span>
+                        </div>
+                        <h3>Število igralcev</h3>
+                        <p>
+                            Vsaka ekipa ima na igrišču največ <strong>11 igralcev</strong>, med njimi mora
+                            biti vratar. Tekma se ne sme začeti ali nadaljevati,
+                            če ima katera od ekip manj kot 7 igralcev.
+                        </p>
+                    </article>
+
+                    <article class="kartica-temna">
+                        <div class="kartica-vrh">
+                            <span class="stevilka">02</span>
+                            <span class="mini-podatek">45' + 45'</span>
+                        </div>
+                        <h3>Trajanje tekme</h3>
+                        <p>
+                            Tekma traja dva polčasa po 45 minut, vmes je odmor, ki ni daljši od 15 minut.
+                            Čas, ki se izgubi zaradi prekinitev, menjav ali pregledov VAR, sodnik
+                            doda kot <em>sodniški podaljšek</em>.
+                        </p>
+                    </article>
+
+                    <article class="kartica-temna">
+                        <div class="kartica-vrh">
+                            <span class="stevilka">03</span>
+                            <span class="kartoni-vizual" aria-hidden="true">
+                                <i class="karton-rumen"></i>
+                                <i class="karton-rdec"></i>
+                            </span>
+                        </div>
+                        <h3>Prekrški in kartoni</h3>
+                        <p>
+                            Za prekršek sodnik dosodi prosti strel ali
+                            enajstmetrovko. <strong>Rumeni karton</strong> je opomin,
+                            dva rumena ali neposredni <strong>rdeči karton</strong> pa pomenita izključitev iz igre.
+                        </p>
+                    </article>
+
+                    <article class="kartica-temna">
+                        <div class="kartica-vrh">
+                            <span class="stevilka">04</span>
+                            <span class="mini-podatek">⇄ DO 5 MENJAV</span>
+                        </div>
+                        <h3>Menjave igralcev</h3>
+                        <p>
+                            V večini uradnih tekmovanj lahko trener med tekmo
+                            opravi do <strong>pet menjav</strong>, in sicer v največ treh
+                            prekinitvah igre (odmor med polčasoma se ne šteje).
+                        </p>
+                    </article>
+                </div>
+
+                <!-- 4 interaktivna pogosta vprašanja s pop-up oknom -->
+                <h3 class="podnaslov-temen">Pogosta vprašanja o pravilih (klikni za razlago)</h3>
+                <div class="dodatna-pravila">
+                    <button type="button" class="pravilo-odpri vprasanje-sproznik" data-oznaka="PRAVILO 11 · OFFSIDE" data-tip="pravilo" aria-haspopup="dialog">
+                        <span class="pravilo-naslov">Kaj je prepovedani položaj (offsajd)?</span>
+                        <span class="pravilo-plus" aria-hidden="true">+</span>
+                        <span class="vprasanje-skrito" hidden>
+                            Igralec je v prepovedanem položaju, če je v trenutku podaje soigralca na nasprotnikovi
+                            polovici z delom telesa, s katerim lahko doseže gol, bližje golu nasprotnika kot žoga
+                            in predzadnji branilec. Prekršek je, če pri tem vpliva na igro.
+                        </span>
+                    </button>
+
+                    <button type="button" class="pravilo-odpri vprasanje-sproznik" data-oznaka="TEHNOLOGIJA · VAR" data-tip="pravilo" aria-haspopup="dialog">
+                        <span class="pravilo-naslov">Kako deluje sodniški sistem VAR?</span>
+                        <span class="pravilo-plus" aria-hidden="true">+</span>
+                        <span class="vprasanje-skrito" hidden>
+                            VAR (<em>Video Assistant Referee</em>) glavnemu sodniku pomaga s posnetki z več kamer.
+                            Posega lahko pri štirih vrstah odločitev: pri golih, enajstmetrovkah, neposrednih rdečih kartonih
+                            in pri napačni identifikaciji kaznovanega igralca. Od sezone 2026/27 lahko VAR preveri tudi
+                            rdeči karton, ki sledi očitno napačnemu drugemu rumenemu kartonu.
+                        </span>
+                    </button>
+
+                    <button type="button" class="pravilo-odpri vprasanje-sproznik" data-oznaka="PRAVILO 14 · ENAJSTMETROVKA" data-tip="pravilo" aria-haspopup="dialog">
+                        <span class="pravilo-naslov">Kdaj sodnik dosodi enajstmetrovko?</span>
+                        <span class="pravilo-plus" aria-hidden="true">+</span>
+                        <span class="vprasanje-skrito" hidden>
+                            Enajstmetrovka (strel z bele točke, ki je 11 metrov od gola) se dosodi, kadar branilec
+                            v svojem kazenskem prostoru stori prekršek za neposredni prosti strel, na primer namerno igra z roko.
+                        </span>
+                    </button>
+
+                    <button type="button" class="pravilo-odpri vprasanje-sproznik" data-oznaka="IZLOČILNI BOJI · PODALJŠEK" data-tip="pravilo" aria-haspopup="dialog">
+                        <span class="pravilo-naslov">Kaj se zgodi ob neodločenem izidu v izločilnih bojih?</span>
+                        <span class="pravilo-plus" aria-hidden="true">+</span>
+                        <span class="vprasanje-skrito" hidden>
+                            Na tekmah, kjer mora zmagati ena ekipa, sledita ob izenačenju po 90 minutah dva podaljška po 15 minut.
+                            Če je izid še vedno izenačen, zmagovalca odloči streljanje enajstmetrovk.
+                        </span>
+                    </button>
+                </div>
+
+                <div class="opomba-temna">
+                    <strong>Uradni vir:</strong> Veljavna pravila igre vsako leto objavi organizacija
+                    <a href="https://www.theifab.com/laws/latest/" target="_blank" rel="noopener noreferrer">IFAB (International Football Association Board)</a>.
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+             4. NOGOMETNA OPREMA
+             ======================================================= -->
+        <section id="oprema" class="odsek">
+            <div class="ovoj oprema-mreza">
+                <div class="oprema-besedilo">
+                    <p class="nadnaslov">Priprava na tekmo</p>
+                    <h2>Nogometna oprema</h2>
+                    <p>
+                        Prava oprema igralcu omogoča stabilen oprijem na travi
+                        in ga ščiti pred poškodbami v dvobojih.
+                    </p>
+
+                    <!-- Neurejen seznam (ul) opreme z modernim kartičnim videzom -->
+                    <ul class="seznam seznam-opreme">
+                        <li><strong>Dres in kratke hlače:</strong> lahka oblačila v barvah ekipe.</li>
+                        <li><strong>Visoke nogavice:</strong> popolnoma pokrivajo ščitnike in jih držijo na mestu.</li>
+                        <li><strong>Ščitniki za goleni:</strong> <em>obvezen</em> del opreme za zaščito nog pred udarci.</li>
+                        <li><strong>Kopačke:</strong> obutev s čepki, ki igralcu omogoča boljši oprijem pri hitrem teku in obratih.</li>
+                        <li><strong>Nogometna žoga:</strong> predpisane velikosti 5 za starejše selekcije in člane.</li>
+                        <li><strong>Vratarjeve rokavice:</strong> posebna pena za boljši oprijem žoge.</li>
+                    </ul>
+
+                    <p class="opomba-svetla">
+                        <strong>Varnostno pravilo IFAB:</strong> Od sezone 2026/27 pravila namesto o nakitu govorijo o dodatkih
+                        (na primer prstanih, verižicah in zapestnicah). Dovoljeni so, če niso nevarni in so varno prekriti. Nevarne predmete mora igralec sneti, prelepljanje z lepilnim trakom pri njih ni dovoljeno.
+                    </p>
+                </div>
+
+                <div class="oprema-slika">
+                    <div class="oprema-glava">
+                        <span>KIT CHECKLIST</span>
+                        <span>OBVEZNO ZA TEKMO</span>
+                    </div>
+                    <div class="oprema-slika-ovoj">
+                        <img src="images/nogometna_oprema.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="Nogometna oprema na travi: kopačke, žoga, ščitniki in vratarske rokavice">
+                    </div>
+                    <p class="podpis-slike">Osnovna oprema nogometaša in vratarja na zelenici pred začetkom tekme.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="locnica">
+
+        <!-- =======================================================
+             5. ZNANI NOGOMETAŠI (PURE CSS FILTER + COLLECTOR CARDS)
+             ======================================================= -->
+        <section id="igralci" class="odsek odsek-igralci">
+            <div class="ovoj">
+                <div class="glava-odseka">
+                    <p class="nadnaslov">Hall of Fame · Sodobne legende</p>
+                    <h2>Znani nogometaši</h2>
+                    <p class="uvodni-opis-temen">
+                        Štirje znani igralci, ki so v zadnjih letih zaznamovali nogomet.
+                        Med njimi je tudi kapetan slovenske reprezentance. Po položaju jih lahko filtriraš.
+                    </p>
+                </div>
+
+                <!-- Čisti CSS filter po vlogi (brez JavaScripta) -->
+                <div class="igralci-filter-sistem">
+                    <input type="radio" name="filter-igralci" id="flt-vsi" class="filter-radio" checked>
+                    <input type="radio" name="filter-igralci" id="flt-nap" class="filter-radio">
+                    <input type="radio" name="filter-igralci" id="flt-vez" class="filter-radio">
+                    <input type="radio" name="filter-igralci" id="flt-gk" class="filter-radio">
+
+                    <div class="filter-vrstica" role="group" aria-label="Filtriraj igralce po položaju">
+                        <label for="flt-vsi" class="filter-gumb fg-vsi">Vsi igralci (4)</label>
+                        <label for="flt-nap" class="filter-gumb fg-nap">Napadalci (2)</label>
+                        <label for="flt-vez" class="filter-gumb fg-vez">Vezisti (1)</label>
+                        <label for="flt-gk" class="filter-gumb fg-gk">Vratarji (1)</label>
+                    </div>
+
+                    <div class="kartice-igralci">
+                        <article class="kartica-igralec vloga-nap" data-igralec="messi">
+                            <div class="slika-ovoj">
+                                <span class="znacka">ARG</span>
+                                <span class="stevilka-dresa">#10</span>
+                                <img class="slika-igralca" width="400" height="500" loading="lazy" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/5/53/Lionel_Messi_2025.jpg" alt="Lionel Messi na nogometnem igrišču">
+                            </div>
+                            <div class="igralec-vsebina">
+                                <h3>Lionel Messi</h3>
+                                <p class="polozaj">Argentina · Napadalec</p>
+                                <p>
+                                    Znan je po odličnem vodenju žoge, pregledu nad igro in natančnih strelih.
+                                    Z Argentino je leta 2022 postal svetovni prvak.
+                                </p>
+                                <div class="vrlina-vrstica">
+                                    <span>Tehnika &amp; pregled</span>
+                                    <div class="vrstica-bar"><i style="width: 99%;"></i></div>
+                                </div>
+                                <p class="dosezek">🏆 Svetovni prvak 2022</p>
+                            </div>
+                        </article>
+
+                        <article class="kartica-igralec vloga-nap" data-igralec="ronaldo">
+                            <div class="slika-ovoj">
+                                <span class="znacka">POR</span>
+                                <span class="stevilka-dresa">#7</span>
+                                <img class="slika-igralca" width="400" height="500" loading="lazy" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="Cristiano Ronaldo v dresu Portugalske">
+                            </div>
+                            <div class="igralec-vsebina">
+                                <h3>Cristiano Ronaldo</h3>
+                                <p class="polozaj">Portugalska · Napadalec</p>
+                                <p>
+                                    Znan je po hitrosti, skoku in močnem strelu.
+                                    S Portugalsko je leta 2016 osvojil evropsko prvenstvo.
+                                </p>
+                                <div class="vrlina-vrstica">
+                                    <span>Moč strela &amp; skok</span>
+                                    <div class="vrstica-bar"><i style="width: 98%;"></i></div>
+                                </div>
+                                <p class="dosezek">🏆 Evropski prvak 2016</p>
+                            </div>
+                        </article>
+
+                        <article class="kartica-igralec vloga-vez" data-igralec="modric">
+                            <div class="slika-ovoj">
+                                <span class="znacka">CRO</span>
+                                <span class="stevilka-dresa">#10</span>
+                                <img class="slika-igralca" width="400" height="500" loading="lazy" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/3/35/Luka_Modric_Croatia_v_Portugal_2_July_2026-055_%28cropped%29.jpg" alt="Luka Modrić v dresu Hrvaške">
+                            </div>
+                            <div class="igralec-vsebina">
+                                <h3>Luka Modrić</h3>
+                                <p class="polozaj">Hrvaška · Vezist</p>
+                                <p>
+                                    Vezist, ki odlično bere igro in rad podaja z zunanjim delom stopala.
+                                    Leta 2018 je prejel nagrado <em>Ballon d'Or</em>.
+                                </p>
+                                <div class="vrlina-vrstica">
+                                    <span>Natančnost podaj</span>
+                                    <div class="vrstica-bar"><i style="width: 97%;"></i></div>
+                                </div>
+                                <p class="dosezek">🏆 Ballon d'Or 2018</p>
+                            </div>
+                        </article>
+
+                        <article class="kartica-igralec vloga-gk" data-igralec="oblak">
+                            <div class="slika-ovoj">
+                                <span class="znacka">SLO</span>
+                                <span class="stevilka-dresa">#1</span>
+                                <img class="slika-igralca" width="400" height="500" loading="lazy" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Jan_Oblak_2019.jpg" alt="Jan Oblak v vratarskem dresu">
+                            </div>
+                            <div class="igralec-vsebina">
+                                <h3>Jan Oblak</h3>
+                                <p class="polozaj">Slovenija · Vratar</p>
+                                <p>
+                                    Slovenski vratar je znan po mirnosti, dobrem postavljanju in hitrih refleksih.
+                                    Že vrsto let je med najboljšimi vratarji na svetu.
+                                </p>
+                                <div class="vrlina-vrstica">
+                                    <span>Refleksi &amp; zbranost</span>
+                                    <div class="vrstica-bar"><i style="width: 98%;"></i></div>
+                                </div>
+                                <p class="dosezek">🇸🇮 Kapetan Slovenije</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Pregledna primerjalna tabela igralcev (na telefonu se samodejno pretvori v pregledne kartice) -->
+                <h3 class="naslov-tabele">Pregledna primerjalna tabela <span class="tabela-namig">(tapni ime za kartico igralca)</span></h3>
+                <div class="tabela-ovoj">
+                    <table class="tabela-igralci">
+                        <thead>
+                            <tr>
+                                <th>Igralec</th>
+                                <th>Država</th>
+                                <th>Položaj</th>
+                                <th>Zaščitni znak</th>
+                                <th>Pomemben dosežek</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Igralec"><button type="button" class="tabela-igralec-gumb" data-igralec="messi" aria-haspopup="dialog">Lionel Messi</button></td>
+                                <td data-label="Država"><span class="drzava-znacka">ARG</span> Argentina</td>
+                                <td data-label="Položaj">Napadalec</td>
+                                <td data-label="Zaščitni znak">Vodenje žoge in pregled</td>
+                                <td data-label="Dosežek">Svetovni prvak 2022</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Igralec"><button type="button" class="tabela-igralec-gumb" data-igralec="ronaldo" aria-haspopup="dialog">Cristiano Ronaldo</button></td>
+                                <td data-label="Država"><span class="drzava-znacka">POR</span> Portugalska</td>
+                                <td data-label="Položaj">Napadalec</td>
+                                <td data-label="Zaščitni znak">Skok in močan strel</td>
+                                <td data-label="Dosežek">Evropski prvak 2016</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Igralec"><button type="button" class="tabela-igralec-gumb" data-igralec="modric" aria-haspopup="dialog">Luka Modrić</button></td>
+                                <td data-label="Država"><span class="drzava-znacka">CRO</span> Hrvaška</td>
+                                <td data-label="Položaj">Vezist</td>
+                                <td data-label="Zaščitni znak">Narekovanje tempa igre</td>
+                                <td data-label="Dosežek">Ballon d'Or 2018</td>
+                            </tr>
+                            <tr>
+                                <td data-label="Igralec"><button type="button" class="tabela-igralec-gumb" data-igralec="oblak" aria-haspopup="dialog">Jan Oblak</button></td>
+                                <td data-label="Država"><span class="drzava-znacka">SLO</span> Slovenija</td>
+                                <td data-label="Položaj">Vratar</td>
+                                <td data-label="Zaščitni znak">Refleksi in zanesljivost</td>
+                                <td data-label="Dosežek">Kapetan slovenske reprezentance</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+             6. MINI NOGOMETNI KVIZ (PURE HTML/CSS ZA VEČJO VKLJUČENOST)
+             ======================================================= -->
+        <section id="kviz" class="odsek odsek-kviz">
+            <div class="ovoj">
+                <div class="glava-odseka">
+                    <p class="nadnaslov">Preveri svoje znanje</p>
+                    <h2>Hitri nogometni izziv</h2>
+                    <p class="uvodni-opis">
+                        Koliko veš o nogometu? Spodaj so tri vprašanja. Ko klikneš nanje,
+                        se pokaže pravilen odgovor.
+                    </p>
+                </div>
+
+                <div class="kviz-mreza">
+                    <button type="button" class="kviz-kartica vprasanje-sproznik" data-oznaka="KVIZ · VPRAŠANJE 01" data-tip="kviz" aria-haspopup="dialog">
+                        <span class="kviz-st">VPRAŠANJE 01</span>
+                        <strong class="kviz-vprasanje-naslov">Koliko igralcev najmanj mora imeti ekipa na igrišču, da se tekma lahko nadaljuje?</strong>
+                        <span class="kviz-namig">Pokaži odgovor →</span>
+                        <span class="vprasanje-skrito" hidden>
+                            <strong>Pravilen odgovor: 7 igralcev.</strong>
+                            <span>Če ekipa zaradi rdečih kartonov ali poškodb ostane s 6 ali manj igralci, sodnik tekmo prekine.</span>
+                        </span>
+                    </button>
+
+                    <button type="button" class="kviz-kartica vprasanje-sproznik" data-oznaka="KVIZ · VPRAŠANJE 02" data-tip="kviz" aria-haspopup="dialog">
+                        <span class="kviz-st">VPRAŠANJE 02</span>
+                        <strong class="kviz-vprasanje-naslov">Kateri igralec iz naše predstavitve je leta 2018 osvojil zlato žogo (Ballon d'Or)?</strong>
+                        <span class="kviz-namig">Pokaži odgovor →</span>
+                        <span class="vprasanje-skrito" hidden>
+                            <strong>Pravilen odgovor: Luka Modrić.</strong>
+                            <span>Hrvaški kapetan je takrat prekinil desetletno prevlado Messija in Ronalda.</span>
+                        </span>
+                    </button>
+
+                    <button type="button" class="kviz-kartica vprasanje-sproznik" data-oznaka="KVIZ · VPRAŠANJE 03" data-tip="kviz" aria-haspopup="dialog">
+                        <span class="kviz-st">VPRAŠANJE 03</span>
+                        <strong class="kviz-vprasanje-naslov">Kje na igrišču sme vratar žogo prijeti z rokami?</strong>
+                        <span class="kviz-namig">Pokaži odgovor →</span>
+                        <span class="vprasanje-skrito" hidden>
+                            <strong>Pravilen odgovor: Samo v svojem kazenskem prostoru.</strong>
+                            <span>Zunaj kazenskega prostora zanj veljajo enaka pravila kot za ostale igralce v polju.</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+             7. VIRI IN UPORABNE POVEZAVE
+             ======================================================= -->
+        <section id="viri" class="odsek odsek-viri">
+            <div class="ovoj">
+                <div class="viri-kartica">
+                    <div class="viri-mreza">
+                        <div>
+                            <p class="nadnaslov">Preberi več</p>
+                            <h2>Viri in uporabne povezave</h2>
+                            <p>
+                                Za vsebino o pravilih, opremi, taktiki in igralcih sem uporabil
+                                spletne strani uradnih nogometnih organizacij:
+                            </p>
+
+                            <!-- Urejen seznam (ol) virov -->
+                            <ol class="seznam">
+                                <li><a href="https://www.theifab.com/laws/latest/" target="_blank" rel="noopener noreferrer">IFAB – uradna nogometna pravila</a></li>
+                                <li><a href="https://www.theifab.com/laws/latest/the-players-equipment/" target="_blank" rel="noopener noreferrer">IFAB – pravila o opremi igralcev</a></li>
+                                <li><a href="https://www.fifa.com/" target="_blank" rel="noopener noreferrer">FIFA – Mednarodna nogometna zveza</a></li>
+                                <li><a href="https://www.uefa.com/" target="_blank" rel="noopener noreferrer">UEFA – Evropska nogometna zveza</a></li>
+                                <li><a href="https://www.nzs.si/" target="_blank" rel="noopener noreferrer">NZS – Nogometna zveza Slovenije</a></li>
+                            </ol>
+                        </div>
+
+                        <div class="viri-stranski-blok">
+                            <h3>O projektni nalogi</h3>
+                            <p>
+                                Stran sem naredil s <strong>HTML5</strong> in <strong>CSS3</strong>, brez zunanjih ogrodij.
+                                Burger meni in nekaj JavaScripta poskrbita, da stran deluje tudi na telefonu in tablici.
+                            </p>
+                            <p class="opomba-svetla">
+                                Avtorji fotografij igralcev in drugega gradiva so navedeni v datoteki <em>images/credits.txt</em>.
+                            </p>
+                            <a class="gumb-nazaj" href="#vrh">↑ Nazaj na vrh strani</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- DOKONČANA NOGA STRANI -->
+    <footer id="noga">
+        <div class="ovoj">
+            <div class="noga-zgoraj">
+                <div class="noga-opis">
+                    <a class="logo" href="#vrh">
+                        <span class="logo-pika" aria-hidden="true"></span>
+                        NOGOMET<span>.</span>
+                    </a>
+                    <p>Spletna stran o pravilih, taktiki, opremi in znanih igralcih nogometa. Prilagojena je za telefon, tablico in računalnik.</p>
+                </div>
+
+                <div class="noga-povezave">
+                    <a href="#uvod">Taktika</a>
+                    <a href="#pravila">Pravila</a>
+                    <a href="#oprema">Oprema</a>
+                    <a href="#igralci">Zvezdniki</a>
+                    <a href="#kviz">Kviz</a>
+                    <a href="#viri">Viri</a>
+                </div>
+            </div>
+
+            <div class="noga-spodaj">
+                <p><strong>Projektna naloga</strong> – Izdelava spletne strani (HTML5 &amp; CSS3)</p>
+                <p>Izdelal: Tim Berginc, 3. Ra</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LEBDEČI GUMB ZA HITRI POVRATEK NA VRH (TELEFON / TABLICA / NAMIZJE) -->
+    <a href="#vrh" id="gumb-na-vrh" class="gumb-na-vrh" aria-label="Nazaj na vrh strani" title="Na vrh">
+        <span aria-hidden="true">↑</span>
+    </a>
+
+    <!-- POP-UP (LIGHTBOX) ZA POVEČAVO SLIK -->
+    <div id="slika-popup" class="slika-popup" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Povečana slika">
+        <div class="slika-popup-vsebina">
+            <button type="button" class="slika-popup-zapri" aria-label="Zapri povečano sliko">&times;</button>
+            <img id="slika-popup-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+            <p id="slika-popup-opis" class="slika-popup-opis"></p>
+        </div>
+    </div>
+
+    <!-- POP-UP ZA POGOSTA VPRAŠANJA IN KVIZ -->
+    <div id="vprasanje-popup" class="vprasanje-popup" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="vprasanje-popup-naslov">
+        <div class="vprasanje-popup-okvir">
+            <button type="button" class="vprasanje-popup-zapri" aria-label="Zapri okno">&times;</button>
+            <div class="vprasanje-popup-vsebina">
+                <span id="vprasanje-popup-oznaka" class="vprasanje-popup-oznaka"></span>
+                <h3 id="vprasanje-popup-naslov" class="vprasanje-popup-naslov"></h3>
+                <div id="vprasanje-popup-telo" class="vprasanje-popup-telo"></div>
+                <button type="button" class="vprasanje-popup-gumb">Razumem</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- POP-UP KARTICA NOGOMETAŠA OB KLIKU NA IME V TABELI -->
+    <div id="igralec-popup" class="igralec-popup" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Kartica nogometaša">
+        <div class="igralec-popup-okvir">
+            <button type="button" class="igralec-popup-zapri" aria-label="Zapri kartico nogometaša">&times;</button>
+            <div id="igralec-popup-vsebina" class="igralec-popup-vsebina"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript za burger meni, gladko drsenje na sidra, pop-up okna in sledenje odsekom -->
+    <script>
+        (function () {
+            const glava = document.getElementById('glava');
+            const burgerGumb = document.getElementById('burger-gumb');
+            const mobilniMeni = document.getElementById('mobilni-meni');
+            const meniOzadje = document.getElementById('meni-ozadje');
+            const gumbNaVrh = document.getElementById('gumb-na-vrh');
+
+            /* 0. Mobilni / tablični burger meni in enotno zaklepanje drsenja */
+            let meniOdprt = false;
+
+            function osveziZaklepDrsenja() {
+                const odprtSloj = meniOdprt ||
+                    (slikaPopup && slikaPopup.classList.contains('odprt')) ||
+                    (vprPopup && vprPopup.classList.contains('odprt')) ||
+                    (igralecPopup && igralecPopup.classList.contains('odprt'));
+                document.body.style.overflow = odprtSloj ? 'hidden' : '';
+            }
+
+            function nastaviMeni(odpri) {
+                meniOdprt = Boolean(odpri);
+                if (!burgerGumb || !mobilniMeni || !meniOzadje) return;
+
+                burgerGumb.classList.toggle('odprt', meniOdprt);
+                burgerGumb.setAttribute('aria-expanded', meniOdprt ? 'true' : 'false');
+                burgerGumb.setAttribute('aria-label', meniOdprt ? 'Zapri navigacijski meni' : 'Odpri navigacijski meni');
+
+                mobilniMeni.classList.toggle('odprt', meniOdprt);
+                mobilniMeni.setAttribute('aria-hidden', meniOdprt ? 'false' : 'true');
+
+                meniOzadje.classList.toggle('odprt', meniOdprt);
+                meniOzadje.setAttribute('aria-hidden', meniOdprt ? 'false' : 'true');
+
+                document.body.classList.toggle('meni-odprt', meniOdprt);
+                osveziZaklepDrsenja();
+            }
+
+            if (burgerGumb) {
+                burgerGumb.addEventListener('click', function () {
+                    nastaviMeni(!meniOdprt);
+                });
+            }
+
+            if (meniOzadje) {
+                meniOzadje.addEventListener('click', function () {
+                    nastaviMeni(false);
+                });
+            }
+
+            window.addEventListener('resize', function () {
+                if (window.innerWidth > 900 && meniOdprt) {
+                    nastaviMeni(false);
+                }
+            }, { passive: true });
+
+            /* 1. Pop-up (lightbox) za slike */
+            const slikaPopup = document.getElementById('slika-popup');
+            const popupImg = document.getElementById('slika-popup-img');
+            const popupOpis = document.getElementById('slika-popup-opis');
+            const zapriSlikoGumb = slikaPopup.querySelector('.slika-popup-zapri');
+            const slike = document.querySelectorAll('main img');
+            let zadnjiFokus = null;
+
+            function odpriSlikaPopup(slika) {
+                zadnjiFokus = document.activeElement;
+                popupImg.src = slika.currentSrc || slika.src;
+                popupImg.alt = slika.alt || '';
+                popupOpis.textContent = slika.alt || '';
+                slikaPopup.classList.add('odprt');
+                slikaPopup.setAttribute('aria-hidden', 'false');
+                osveziZaklepDrsenja();
+                zapriSlikoGumb.focus();
+            }
+
+            function zapriSlikaPopup() {
+                slikaPopup.classList.remove('odprt');
+                slikaPopup.setAttribute('aria-hidden', 'true');
+                osveziZaklepDrsenja();
+                if (zadnjiFokus && typeof zadnjiFokus.focus === 'function') {
+                    zadnjiFokus.focus();
+                }
+            }
+
+            function ustvariRezervnoSlikoIgralca(slika) {
+                if (slika.dataset.rezerva === '1') return;
+                slika.dataset.rezerva = '1';
+                const kartica = slika.closest('.kartica-igralec');
+                const oznaka = kartica && kartica.querySelector('.znacka') ? kartica.querySelector('.znacka').textContent.trim() : 'PRO';
+                const stevilka = kartica && kartica.querySelector('.stevilka-dresa') ? kartica.querySelector('.stevilka-dresa').textContent.trim() : '#10';
+                const svg = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'>" +
+                    "<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>" +
+                    "<stop offset='0%' stop-color='#0b2618'/><stop offset='100%' stop-color='#030b07'/></linearGradient></defs>" +
+                    "<rect width='400' height='500' fill='url(#g)'/>" +
+                    "<circle cx='200' cy='185' r='64' fill='#156634' opacity='0.45'/>" +
+                    "<path d='M92 430c14-78 62-116 108-116s94 38 108 116' fill='#156634' opacity='0.45'/>" +
+                    "<text x='200' y='202' text-anchor='middle' fill='#c4f84a' font-family='system-ui,sans-serif' font-size='44' font-weight='900'>" + oznaka + "</text>" +
+                    "<text x='200' y='388' text-anchor='middle' fill='#ffffff' opacity='0.85' font-family='system-ui,sans-serif' font-size='28' font-weight='800'>" + stevilka + "</text>" +
+                    "</svg>";
+                slika.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+            }
+
+            slike.forEach(function (slika) {
+                if (slika.classList.contains('slika-igralca')) {
+                    slika.addEventListener('error', function () {
+                        ustvariRezervnoSlikoIgralca(slika);
+                    });
+                    if (slika.complete && slika.naturalWidth === 0) {
+                        ustvariRezervnoSlikoIgralca(slika);
+                    }
+                }
+                slika.addEventListener('click', function () {
+                    odpriSlikaPopup(slika);
+                });
+            });
+
+            zapriSlikoGumb.addEventListener('click', zapriSlikaPopup);
+            slikaPopup.addEventListener('click', function (dogodek) {
+                if (dogodek.target === slikaPopup) {
+                    zapriSlikaPopup();
+                }
+            });
+
+            /* 2. Pop-up za pogosta vprašanja in kviz */
+            const vprPopup = document.getElementById('vprasanje-popup');
+            const vprOznaka = document.getElementById('vprasanje-popup-oznaka');
+            const vprNaslov = document.getElementById('vprasanje-popup-naslov');
+            const vprTelo = document.getElementById('vprasanje-popup-telo');
+            const zapriVprGumb = vprPopup.querySelector('.vprasanje-popup-zapri');
+            const razumemGumb = vprPopup.querySelector('.vprasanje-popup-gumb');
+            const vprSprozniki = document.querySelectorAll('.vprasanje-sproznik');
+
+            function odpriVprPopup(gumb) {
+                zadnjiFokus = gumb;
+                const oznaka = gumb.getAttribute('data-oznaka') || 'RAZLAGA';
+                const tip = gumb.getAttribute('data-tip') || 'pravilo';
+                const naslovEl = gumb.querySelector('.pravilo-naslov, .kviz-vprasanje-naslov');
+                const skritoEl = gumb.querySelector('.vprasanje-skrito');
+
+                vprOznaka.textContent = oznaka;
+                vprNaslov.textContent = naslovEl ? naslovEl.textContent.trim() : '';
+                vprTelo.innerHTML = skritoEl ? skritoEl.innerHTML : '';
+                vprPopup.setAttribute('data-tip', tip);
+                vprPopup.classList.add('odprt');
+                vprPopup.setAttribute('aria-hidden', 'false');
+                osveziZaklepDrsenja();
+                zapriVprGumb.focus();
+            }
+
+            function zapriVprPopup() {
+                vprPopup.classList.remove('odprt');
+                vprPopup.setAttribute('aria-hidden', 'true');
+                osveziZaklepDrsenja();
+                if (zadnjiFokus && typeof zadnjiFokus.focus === 'function') {
+                    zadnjiFokus.focus();
+                }
+            }
+
+            vprSprozniki.forEach(function (gumb) {
+                gumb.addEventListener('click', function () {
+                    odpriVprPopup(gumb);
+                });
+            });
+
+            zapriVprGumb.addEventListener('click', zapriVprPopup);
+            razumemGumb.addEventListener('click', zapriVprPopup);
+            vprPopup.addEventListener('click', function (dogodek) {
+                if (dogodek.target === vprPopup) {
+                    zapriVprPopup();
+                }
+            });
+
+            /* 2b. Pop-up kartica nogometaša ob kliku na ime v tabeli */
+            const igralecPopup = document.getElementById('igralec-popup');
+            const igralecPopupVsebina = document.getElementById('igralec-popup-vsebina');
+            const zapriIgralcaGumb = igralecPopup.querySelector('.igralec-popup-zapri');
+            const tabelaGumbi = document.querySelectorAll('.tabela-igralec-gumb');
+
+            function odpriIgralecPopup(gumb) {
+                const kljuc = gumb.getAttribute('data-igralec');
+                const izvornaKartica = document.querySelector('.kartica-igralec[data-igralec="' + kljuc + '"]');
+                if (!izvornaKartica) return;
+
+                zadnjiFokus = gumb;
+                const kopija = izvornaKartica.cloneNode(true);
+                kopija.classList.add('kartica-v-popupu');
+                const slika = kopija.querySelector('img');
+                if (slika) {
+                    slika.removeAttribute('loading');
+                }
+                igralecPopupVsebina.innerHTML = '';
+                igralecPopupVsebina.appendChild(kopija);
+
+                const ime = kopija.querySelector('h3');
+                igralecPopup.setAttribute('aria-label', ime ? 'Kartica igralca: ' + ime.textContent.trim() : 'Kartica nogometaša');
+                igralecPopup.classList.add('odprt');
+                igralecPopup.setAttribute('aria-hidden', 'false');
+                osveziZaklepDrsenja();
+                zapriIgralcaGumb.focus();
+            }
+
+            function zapriIgralecPopup() {
+                igralecPopup.classList.remove('odprt');
+                igralecPopup.setAttribute('aria-hidden', 'true');
+                osveziZaklepDrsenja();
+                if (zadnjiFokus && typeof zadnjiFokus.focus === 'function') {
+                    zadnjiFokus.focus();
+                }
+            }
+
+            tabelaGumbi.forEach(function (gumb) {
+                gumb.addEventListener('click', function () {
+                    odpriIgralecPopup(gumb);
+                });
+            });
+
+            zapriIgralcaGumb.addEventListener('click', zapriIgralecPopup);
+            igralecPopup.addEventListener('click', function (dogodek) {
+                if (dogodek.target === igralecPopup) {
+                    zapriIgralecPopup();
+                }
+            });
+
+            document.addEventListener('keydown', function (dogodek) {
+                if (dogodek.key === 'Escape') {
+                    if (meniOdprt) {
+                        nastaviMeni(false);
+                        if (burgerGumb) burgerGumb.focus();
+                    }
+                    if (slikaPopup.classList.contains('odprt')) {
+                        zapriSlikaPopup();
+                    }
+                    if (vprPopup.classList.contains('odprt')) {
+                        zapriVprPopup();
+                    }
+                    if (igralecPopup.classList.contains('odprt')) {
+                        zapriIgralecPopup();
+                    }
+                }
+            });
+
+            /* 3. Gladko pomikanje na sidra (requestAnimationFrame easeInOutQuart) */
+            let aktivnaAnimacijaId = null;
+
+            function zakljuciAnimacijoPomika() {
+                if (aktivnaAnimacijaId !== null) {
+                    cancelAnimationFrame(aktivnaAnimacijaId);
+                    aktivnaAnimacijaId = null;
+                }
+                document.documentElement.classList.remove('med-pomikanjem');
+            }
+
+            /* Če uporabnik med drsenjem sam podrsa s prstom ali koleščkom, takoj predamo nadzor uporabniku */
+            window.addEventListener('wheel', zakljuciAnimacijoPomika, { passive: true });
+            window.addEventListener('touchstart', zakljuciAnimacijoPomika, { passive: true });
+
+            function easeInOutQuart(t) {
+                return t < 0.5
+                    ? 8 * t * t * t * t
+                    : 1 - Math.pow(-2 * t + 2, 4) / 2;
+            }
+
+            function gladkoPomakniNa(ciljniY) {
+                zakljuciAnimacijoPomika();
+
+                const zacetniY = window.scrollY || window.pageYOffset || 0;
+                const največjiY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+                const koncniY = Math.min(Math.max(0, ciljniY), največjiY);
+                const razdalja = koncniY - zacetniY;
+
+                if (Math.abs(razdalja) < 2) {
+                    window.scrollTo(0, koncniY);
+                    return;
+                }
+
+                /* Prilagodljivo trajanje glede na razdaljo: mehko pospeševanje in nežno ustavljanje */
+                const trajanje = Math.min(1300, Math.max(620, Math.abs(razdalja) * 0.52));
+                let zacetniCas = null;
+
+                document.documentElement.classList.add('med-pomikanjem');
+
+                function korak(trenutniCas) {
+                    if (zacetniCas === null) {
+                        zacetniCas = trenutniCas;
+                    }
+                    const preteceno = trenutniCas - zacetniCas;
+                    const napredek = Math.min(preteceno / trajanje, 1);
+                    const faktor = easeInOutQuart(napredek);
+
+                    window.scrollTo(0, zacetniY + razdalja * faktor);
+
+                    if (napredek < 1) {
+                        aktivnaAnimacijaId = requestAnimationFrame(korak);
+                    } else {
+                        aktivnaAnimacijaId = null;
+                        document.documentElement.classList.remove('med-pomikanjem');
+                    }
+                }
+
+                aktivnaAnimacijaId = requestAnimationFrame(korak);
+            }
+
+            function oznaciAktivnoPovezavo(idBrezaZnaka) {
+                document.querySelectorAll('.navigacija a[data-cilj], .mobilni-meni-seznam a[data-cilj]').forEach(function (el) {
+                    el.classList.toggle('aktivno', el.getAttribute('data-cilj') === idBrezaZnaka);
+                });
+            }
+
+            document.querySelectorAll('a[href^="#"]').forEach(function (povezava) {
+                povezava.addEventListener('click', function (dogodek) {
+                    const id = povezava.getAttribute('href');
+                    if (!id || id === '#') return;
+
+                    if (id === '#vrh') {
+                        dogodek.preventDefault();
+                        if (meniOdprt) nastaviMeni(false);
+                        oznaciAktivnoPovezavo('');
+                        history.replaceState(null, '', '#vrh');
+                        requestAnimationFrame(function () {
+                            gladkoPomakniNa(0);
+                        });
+                        return;
+                    }
+
+                    const cilj = document.querySelector(id);
+                    if (!cilj) return;
+
+                    dogodek.preventDefault();
+                    if (meniOdprt) {
+                        nastaviMeni(false);
+                    }
+
+                    const cistiId = id.slice(1);
+                    oznaciAktivnoPovezavo(cistiId);
+                    history.replaceState(null, '', id);
+
+                    /* Počakamo en okvir, da se odklene drsenje po zaprtju burger menija, nato gladko zdrsnemo */
+                    requestAnimationFrame(function () {
+                        const visinaGlave = glava ? glava.getBoundingClientRect().height : 68;
+                        let sidro = cilj;
+                        let odmik = 18;
+
+                        if (id === '#igralci') {
+                            sidro = cilj.querySelector('.glava-odseka') || cilj;
+                            odmik = 14;
+                        } else if (cilj.classList.contains('odsek')) {
+                            sidro = cilj.querySelector('.ovoj') || cilj;
+                            odmik = 20;
+                        }
+
+                        const ciljniY = sidro.getBoundingClientRect().top + window.scrollY - visinaGlave - odmik;
+                        gladkoPomakniNa(ciljniY);
+                    });
+                });
+            });
+
+            /* 4. Sledenje aktivnemu odseku in prikaz lebdečega gumba "Na vrh" */
+            const odsekiIds = ['uvod', 'pravila', 'oprema', 'igralci', 'kviz', 'viri'];
+            const odsekiElementi = odsekiIds
+                .map(function (id) { return document.getElementById(id); })
+                .filter(Boolean);
+
+            function osveziStanjeObPomiku() {
+                const y = window.scrollY || 0;
+                if (gumbNaVrh) {
+                    gumbNaVrh.classList.toggle('viden', y > 460);
+                }
+
+                if (aktivnaAnimacijaId !== null) return;
+
+                const visinaGlave = glava ? glava.getBoundingClientRect().height : 72;
+                const referencaY = y + visinaGlave + 140;
+                let trenutni = '';
+
+                for (let i = 0; i < odsekiElementi.length; i++) {
+                    const sekcija = odsekiElementi[i];
+                    if (sekcija.offsetTop <= referencaY) {
+                        trenutni = sekcija.id;
+                    }
+                }
+                oznaciAktivnoPovezavo(trenutni);
+            }
+
+            window.addEventListener('scroll', osveziStanjeObPomiku, { passive: true });
+            osveziStanjeObPomiku();
+        })();
+    </script>
+
+</body>
+</html>
